@@ -1,0 +1,6 @@
+numpy>=1.26
+scipy>=1.14
+pandas>=2.2
+matplotlib>=3.8
+filterpy>=1.4.5
+pytest>=8.0
